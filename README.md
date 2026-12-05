@@ -62,10 +62,17 @@ strategy-skills-for-claude/
     │   ├── risk-and-mitigation.md
     │   ├── kpi-architect.md
     │   └── value-realization.md
-    └── 06-alignment-and-executive-communication/
-        ├── stakeholder-alignment.md
-        ├── narrative-builder.md
-        └── decision-memo.md
+    ├── 06-alignment-and-executive-communication/
+    │   ├── stakeholder-alignment.md
+    │   ├── narrative-builder.md
+    │   └── decision-memo.md
+    └── 07-goldageing-silver-economy/   (Português)
+        ├── diagnostico-territorial-envelhecimento.md
+        ├── certificacao-senior-friendly.md
+        ├── plano-municipal-envelhecimento-ativo.md
+        ├── modelo-negocio-silver-economy.md
+        ├── candidatura-fundos-europeus.md
+        └── programa-combate-solidao.md
 ```
 
 Each markdown file under `skills/` is an individual skill definition. To upload one into Claude, place the chosen file in a temporary folder and name it `SKILL.md`.
@@ -135,6 +142,19 @@ Use these when the work must survive the meeting: pre-wire stakeholders, sharpen
 | [Narrative Builder](skills/06-alignment-and-executive-communication/narrative-builder.md) | You need the story to land in the first 60 seconds | Pyramid story, SCQA, hostile Q&A |
 | [Decision Memo](skills/06-alignment-and-executive-communication/decision-memo.md) | An executive needs a clear recommendation in writing | Decision memo with options and next steps |
 
+### 7. GoldAgeing — Silver Economy (Português)
+
+Skills em português para a consultoria GoldAgeing: envelhecimento ativo, territórios e serviços senior-friendly, inovação social e Silver Economy, com foco em Portugal e na União Europeia. Seguem a estrutura Enquadramento → Diagnóstico → Proposta → Implementação → Impacto.
+
+| Skill | Usar quando | Resultado |
+|---|---|---|
+| [Diagnóstico Territorial do Envelhecimento](skills/07-goldageing-silver-economy/diagnostico-territorial-envelhecimento.md) | É preciso um retrato do envelhecimento num município ou região | Indicadores, 8 domínios da OMS, atores, oportunidades |
+| [Certificação Senior-Friendly](skills/07-goldageing-silver-economy/certificacao-senior-friendly.md) | Um negócio ou espaço quer preparar-se para o selo | Grelha de avaliação e plano de melhoria |
+| [Plano Municipal de Envelhecimento Ativo](skills/07-goldageing-silver-economy/plano-municipal-envelhecimento-ativo.md) | Um município precisa de passar do diagnóstico à ação | Eixos, medidas, cronograma, governação, KPIs |
+| [Modelo de Negócio Silver Economy](skills/07-goldageing-silver-economy/modelo-negocio-silver-economy.md) | Uma empresa quer crescer no mercado 50+ | Segmentos, proposta de valor, validação |
+| [Candidatura a Fundos Europeus](skills/07-goldageing-silver-economy/candidatura-fundos-europeus.md) | Um projeto precisa de financiamento | Lógica de intervenção, memória descritiva, indicadores |
+| [Programa de Combate à Solidão](skills/07-goldageing-silver-economy/programa-combate-solidao.md) | É preciso reduzir o isolamento de pessoas mais velhas | Modelo de sinalização, respostas, avaliação |
+
 ## How To Install
 
 This repository keeps the 21 skills as standalone markdown files grouped under `skills/`. Claude expects an uploaded skill folder to contain a file named `SKILL.md`, so use a small temporary folder when you want to install one.
@@ -185,6 +205,13 @@ Need to make benefits stick?                   -> 05-risk-performance-and-value-
 Need to win approval before the meeting?       -> 06-alignment-and-executive-communication/stakeholder-alignment
 Need the story?                                -> 06-alignment-and-executive-communication/narrative-builder
 Need a written executive decision?             -> 06-alignment-and-executive-communication/decision-memo
+
+Retrato do envelhecimento num território?      -> 07-goldageing-silver-economy/diagnostico-territorial-envelhecimento
+Preparar um selo Senior-Friendly?              -> 07-goldageing-silver-economy/certificacao-senior-friendly
+Plano de ação para um município?               -> 07-goldageing-silver-economy/plano-municipal-envelhecimento-ativo
+Negócio para o mercado 50+?                    -> 07-goldageing-silver-economy/modelo-negocio-silver-economy
+Candidatura a financiamento?                   -> 07-goldageing-silver-economy/candidatura-fundos-europeus
+Combater a solidão e o isolamento?             -> 07-goldageing-silver-economy/programa-combate-solidao
 ```
 
 ## Example Prompts
