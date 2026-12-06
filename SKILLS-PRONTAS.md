@@ -17,7 +17,7 @@ Para regenerar os pacotes depois de editar uma skill: `./scripts/empacotar-skill
 | # | Skill (pacote) | Para que serve | Resultado | Prompt de teste |
 |---|---|---|---|---|
 | 1 | `diagnostico-territorial-envelhecimento.zip` | Retrato demográfico, social, económico e territorial do envelhecimento num município ou região | Indicadores, leitura pelos 8 domínios da OMS, atores, oportunidades | "Faz o diagnóstico territorial do envelhecimento no concelho de Santarém." |
-| 2 | `certificacao-senior-friendly.zip` | Auditar e preparar negócios, serviços ou espaços públicos para o selo Senior-Friendly | Grelha de avaliação, checklist 50+, plano de melhoria | "Prepara uma auditoria Senior-Friendly para uma farmácia de bairro." |
+| 2 | `certificacao-senior-friendly.zip` | Auditar e preparar negócios, serviços ou espaços públicos para o selo Senior-Friendly (modelo BIG5™) | Score BIG5 (0–4, 5 dimensões), selo Bronze/Silver/Gold™, roadmap de melhoria | "Prepara uma auditoria Senior-Friendly para uma farmácia de bairro." |
 | 3 | `plano-municipal-envelhecimento-ativo.zip` | Plano municipal/intermunicipal de envelhecimento ativo e saudável | Eixos, medidas, cronograma, orçamento indicativo, governação, KPIs | "Desenha um plano municipal de envelhecimento ativo para 2027–2030." |
 | 4 | `modelo-negocio-silver-economy.zip` | Proposta de valor e modelo de negócio para o mercado 50+ | Segmentos 50+, proposta de valor, plano de validação, pitch | "Valida esta ideia de turismo sénior no Ribatejo." |
 | 5 | `candidatura-fundos-europeus.zip` | Estruturar e redigir candidaturas a fundos nacionais e europeus | Enquadramento no aviso, lógica de intervenção, memória descritiva, indicadores | "Estrutura uma candidatura para um projeto intergeracional de inclusão digital." |
@@ -108,7 +108,7 @@ Estas 6 skills já estão ativas na sua conta Claude: não é preciso carregá-l
 | Tema | Skill da conta | Skill do repositório | Como usar em conjunto |
 |---|---|---|---|
 | Fundos europeus | `goldageing-fundos-europeus` (encontrar e avaliar o aviso) | `candidatura-fundos-europeus` (redigir a candidatura: lógica de intervenção, memória descritiva, indicadores) | Complementares: primeiro a da conta, depois a do repositório. Ambas proíbem inventar avisos, prazos ou montantes. |
-| Certificação Senior-Friendly | `goldageing-big5` (escala 0–4, 5 dimensões BIG5, selos Bronze ≥60 / Silver ≥80 / Gold™ ≥90) | `certificacao-senior-friendly` (escala 0–2, dimensões próprias, sem limiares de selo) | **Conflito.** As duas usam escalas e níveis diferentes, o que pode dar resultados incoerentes ao cliente. Recomenda-se alinhar a skill do repositório com o BIG5™. |
+| Certificação Senior-Friendly | `goldageing-big5` (modelo completo: decks, business case, ROI) | `certificacao-senior-friendly` (auditoria prática no terreno) | **Alinhadas.** A skill do repositório usa o mesmo modelo BIG5™ (5 dimensões, escala 0–4, pesos por contexto, selos Bronze ≥60 / Silver ≥80 / Gold™ ≥90) e dá a grelha de auditoria detalhada. |
 | Business case, ROI e risco | `goldageing-big5` | `business-case-builder`, `risk-and-mitigation` | O BIG5 dá o formato GoldAgeing; as skills do repositório aprofundam a análise. |
 | Propostas comerciais | `goldageing-vendas`, `goldageing-marketing` | — (e `proposal-builder` do Small Business) | Usar `goldageing-vendas`: tem os pacotes e preços GoldAgeing. |
 

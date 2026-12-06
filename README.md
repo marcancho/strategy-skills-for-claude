@@ -149,7 +149,7 @@ Skills em português para a consultoria GoldAgeing: envelhecimento ativo, territ
 | Skill | Usar quando | Resultado |
 |---|---|---|
 | [Diagnóstico Territorial do Envelhecimento](skills/07-goldageing-silver-economy/diagnostico-territorial-envelhecimento.md) | É preciso um retrato do envelhecimento num município ou região | Indicadores, 8 domínios da OMS, atores, oportunidades |
-| [Certificação Senior-Friendly](skills/07-goldageing-silver-economy/certificacao-senior-friendly.md) | Um negócio ou espaço quer preparar-se para o selo | Grelha de avaliação e plano de melhoria |
+| [Certificação Senior-Friendly](skills/07-goldageing-silver-economy/certificacao-senior-friendly.md) | Um negócio ou espaço quer preparar-se para o selo | Score BIG5™, selo Bronze/Silver/Gold™, roadmap de melhoria |
 | [Plano Municipal de Envelhecimento Ativo](skills/07-goldageing-silver-economy/plano-municipal-envelhecimento-ativo.md) | Um município precisa de passar do diagnóstico à ação | Eixos, medidas, cronograma, governação, KPIs |
 | [Modelo de Negócio Silver Economy](skills/07-goldageing-silver-economy/modelo-negocio-silver-economy.md) | Uma empresa quer crescer no mercado 50+ | Segmentos, proposta de valor, validação |
 | [Candidatura a Fundos Europeus](skills/07-goldageing-silver-economy/candidatura-fundos-europeus.md) | Um projeto precisa de financiamento | Lógica de intervenção, memória descritiva, indicadores |
