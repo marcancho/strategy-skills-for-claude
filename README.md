@@ -157,6 +157,8 @@ Skills em português para a consultoria GoldAgeing: envelhecimento ativo, territ
 
 ## How To Install
 
+> **Atalho:** os 27 pacotes `.zip` já estão prontos em [`prontas-a-usar/`](prontas-a-usar/) — ver o catálogo [SKILLS-PRONTAS.md](SKILLS-PRONTAS.md).
+
 This repository keeps the 21 skills as standalone markdown files grouped under `skills/`. Claude expects an uploaded skill folder to contain a file named `SKILL.md`, so use a small temporary folder when you want to install one.
 
 1. Pick a markdown file under one of the `skills/` category folders.
