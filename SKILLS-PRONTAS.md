@@ -87,3 +87,57 @@ Para regenerar os pacotes depois de editar uma skill: `./scripts/empacotar-skill
 | **Certificação de comércio/serviços** | 2 Certificação Senior-Friendly → 19 Priorização de melhorias → 24 Realização de valor |
 | **Novo negócio Silver Economy** | 10 Market mapping → 12 Segmentação → 4 Modelo de negócio → 16 Business case → 27 Decision memo |
 | **Apresentação a decisores/investidores** | 26 Narrative builder → 27 Decision memo |
+
+---
+
+## H. Skills GoldAgeing já instaladas na conta (não estão neste repositório)
+
+Estas 6 skills já estão ativas na sua conta Claude: não é preciso carregá-las.
+
+| Skill | Para que serve | Usar quando |
+|---|---|---|
+| `goldageingconsultor` | Consultor sénior generalista (envelhecimento, Silver Economy, AgeTech, turismo sénior, políticas públicas) | Base de conhecimento técnico para qualquer pedido GoldAgeing |
+| `goldageing-big5` | Sistema BIG5™: 5 dimensões (Social, Tecnológica, Institucional, Territorial, Económica), scoring 0–4, selos Bronze / Silver / Gold™, decks (7, 10 e 12 slides), business case, ROI, risco, Gantt 12 meses | Diagnóstico com pontuação, certificação, decks para câmaras/investidores |
+| `goldageing-fundos-europeus` | Pesquisa de financiamento (Portugal 2030, COMPETE, PRR, Horizonte Europa, Interreg, Erasmus+, EEA Grants, etc.), elegibilidade, orçamento, cronograma | "Que apoios existem para X?", triagem de avisos |
+| `goldageing-marketing` | Posts LinkedIn/Instagram, newsletter, blog SEO, press release, plano editorial, calendário de datas-chave | Conteúdos e comunicação institucional |
+| `goldageing-vendas` | Qualificação de leads (BANT+), scripts de prospeção, propostas, pacotes e preços, objeções, pipeline | Prospeção e propostas comerciais |
+| `goldageing-formacao` | Fichas de curso, planos de sessão, e-learning, avaliação Kirkpatrick, financiamento de formação (FSE+, IEFP) | Workshops, formações, capacitação |
+
+### Sobreposições entre as skills da conta e as do repositório
+
+| Tema | Skill da conta | Skill do repositório | Como usar em conjunto |
+|---|---|---|---|
+| Fundos europeus | `goldageing-fundos-europeus` (encontrar e avaliar o aviso) | `candidatura-fundos-europeus` (redigir a candidatura: lógica de intervenção, memória descritiva, indicadores) | Complementares: primeiro a da conta, depois a do repositório. Ambas proíbem inventar avisos, prazos ou montantes. |
+| Certificação Senior-Friendly | `goldageing-big5` (escala 0–4, 5 dimensões BIG5, selos Bronze ≥60 / Silver ≥80 / Gold™ ≥90) | `certificacao-senior-friendly` (escala 0–2, dimensões próprias, sem limiares de selo) | **Conflito.** As duas usam escalas e níveis diferentes, o que pode dar resultados incoerentes ao cliente. Recomenda-se alinhar a skill do repositório com o BIG5™. |
+| Business case, ROI e risco | `goldageing-big5` | `business-case-builder`, `risk-and-mitigation` | O BIG5 dá o formato GoldAgeing; as skills do repositório aprofundam a análise. |
+| Propostas comerciais | `goldageing-vendas`, `goldageing-marketing` | — (e `proposal-builder` do Small Business) | Usar `goldageing-vendas`: tem os pacotes e preços GoldAgeing. |
+
+---
+
+## I. Plugin Small Business (Anthropic) — já instalado
+
+O plugin **Small Business** (v1.35.3) está instalado e ativo, com 41 skills. Funciona sobretudo **ligado às suas ferramentas** (Gmail, Google Calendar, HubSpot, Canva, QuickBooks/Xero, Stripe, etc.): sem esses conectores, muitas skills ficam limitadas. Para começar, peça *"ajuda-me a configurar o Small Business"* (skill `smb-onboard`), ou descreva a necessidade e a `smb-router` indica a skill certa.
+
+### Mais úteis para a GoldAgeing
+
+| Skill | O que faz | Aplicação GoldAgeing |
+|---|---|---|
+| `grant-rfp-writer` | Encontra concursos/subvenções, decisão go/no-go, redige a candidatura | Concursos públicos e RFP de municípios (complementa as skills de fundos) |
+| `proposal-builder` | Transforma notas, transcrições ou um caderno de encargos numa proposta orçamentada | Propostas a câmaras e empresas após reunião |
+| `lead-finder` / `grow-pipeline` | Lista de prospects com perfil de cliente ideal e contactos | Identificar municípios, IPSS, hotéis, farmácias-alvo |
+| `outreach-composer` / `speed-to-lead` | Sequências de contacto no seu estilo; resposta rápida a pedidos recebidos | Prospeção e follow-up |
+| `crm-autopilot` / `lead-triage` / `call-list` | CRM sempre atualizado (HubSpot), priorização de leads, lista de chamadas do dia | Gestão do pipeline comercial |
+| `social-content-engine` / `canva-creator` / `content-strategy` | Calendário editorial, grafismos Canva, legendas | LinkedIn e campanhas (em conjunto com `goldageing-marketing`) |
+| `seo-ai-visibility` | Auditoria SEO e visibilidade em respostas de IA | Site goldageing |
+| `review-reputation` | Agrega avaliações e comentários de clientes | Acompanhar reputação |
+| `contract-review` | Revisão ligeira de NDA, contratos de prestação de serviços e de fornecedores | Contratos com clientes e parceiros |
+| `inbox-manager` / `monday-brief` / `business-pulse` | Triagem do email, briefing semanal, retrato do negócio | Gestão diária da consultoria |
+| `cash-flow-snapshot` / `invoice-chase` | Previsão de tesouraria a 30/60/90 dias, lembretes de faturas em atraso | Gestão financeira |
+| `job-post-builder` / `hiring-screener` | Anúncio de vaga, guião de entrevista, triagem de candidaturas | Recrutar formadores e consultores |
+| `build-agent` | Transforma uma tarefa repetida numa skill própria | Criar novas skills GoldAgeing |
+
+### Pouco relevantes ou a usar com cautela
+
+- **`tax-prep`, `tax-season-organizer`, `payroll-prep`, `plan-payroll`:** pensadas para impostos e salários dos EUA. Para Portugal, servem no máximo para organizar a informação para o contabilista.
+- **`inventory-planner`, `restock`, `ticket-deflector`:** destinadas a comércio com stock e lojas online. Pouco aplicáveis a uma consultoria.
+- **`ad-manager`:** só lê anúncios do TikTok de forma nativa; outras plataformas exigem uma ligação via Zapier.
