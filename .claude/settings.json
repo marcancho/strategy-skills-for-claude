@@ -257,5 +257,23 @@
         "repo": "ruvnet/ruflo"
       }
     }
+  },
+  "pluginConfigs": {
+    "ruflo-mods@ruflo": {
+      "options": {
+        "costBudgetUsd": 5,
+        "costHardStop": true
+      }
+    },
+    "ruflo-swarm@ruflo": {
+      "options": {
+        "audit": true
+      }
+    },
+    "ruflo-console@ruflo": {
+      "options": {
+        "piiGuard": true
+      }
+    }
   }
 }
