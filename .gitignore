@@ -15,3 +15,6 @@
 .swarm/*.db
 .swarm/*.db.ruvector
 .claude/settings.json.bak-*
+.claude-flow/mods/session.json
+.claude-flow/protector-mod/alerts.jsonl
+.claude-flow/protector-mod/status.json
