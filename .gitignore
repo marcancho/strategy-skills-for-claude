@@ -18,3 +18,4 @@
 .claude-flow/mods/session.json
 .claude-flow/protector-mod/alerts.jsonl
 .claude-flow/protector-mod/status.json
+.claude-flow/protector-mod/baseline.json
