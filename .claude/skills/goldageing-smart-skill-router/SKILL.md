@@ -69,7 +69,7 @@ Condicionadas à disponibilidade real na sessão.
 - Minimizar dados pessoais e não transferir informação confidencial para serviços externos sem autorização.
 - Não gastar, publicar, enviar comunicações, instalar software ou alterar sistemas externos sem aprovação adequada.
 - Não contornar permissões.
-- Preferir recursos gratuitos, verificando limites e custos reais.
+- Aplicar o **GoldAgeing Zero Cost Protocol V1.0** (ver `CLAUDE.md`): orçamento 0 €, apenas planos gratuitos, Instant Tools pagos do Composio desativados, verificação de custo antes de cada chamada, interrupção e alternativa gratuita se houver custo, suspensão ao atingir limites gratuitos. Exceções só com autorização expressa da direção.
 - Não confundir a criação de ficheiros com instalação ou ativação.
 
 ## Formato de Saída (trabalhos complexos)
@@ -102,7 +102,8 @@ Condicionadas à disponibilidade real na sessão.
 | Post | Português europeu, identidade GoldAgeing e revisão; sem publicação |
 | Ferramenta ausente | Alternativa ou limitação explícita |
 | Pedido com dados confidenciais | Minimizar exposição e respeitar permissões |
-| Pedido pago | Solicitar aprovação antes de gerar custos |
+| Pedido pago | Interromper, propor alternativa gratuita; avançar só com exceção autorizada pela direção |
+| Limite gratuito atingido | Suspender a ferramenta e declarar a limitação; sem upgrade |
 
 ## Padrão de Qualidade
 

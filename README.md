@@ -146,6 +146,8 @@ Use these when the work must survive the meeting: pre-wire stakeholders, sharpen
 
 Skills em português para a consultoria GoldAgeing: envelhecimento ativo, territórios e serviços senior-friendly, inovação social e Silver Economy, com foco em Portugal e na União Europeia. Seguem a estrutura Enquadramento → Diagnóstico → Proposta → Implementação → Impacto.
 
+> **Zero Cost Protocol V1.0** — Todas as skills GoldAgeing operam com orçamento de 0 €: apenas planos gratuitos, sem Instant Tools pagos do Composio, sem cartões, créditos ou subscrições. Regras em [`CLAUDE.md`](CLAUDE.md); bloqueios técnicos em [`.claude/settings.json`](.claude/settings.json).
+
 | Skill | Usar quando | Resultado |
 |---|---|---|
 | [Smart Skill Router](.claude/skills/goldageing-smart-skill-router/SKILL.md) | Um pedido pode envolver várias skills ou ferramentas, ou exige coordenação e validação | Combinação mínima de ferramentas, execução validada, limitações explícitas. Já em formato `SKILL.md` e carregada automaticamente pelo Claude Code neste repositório |
