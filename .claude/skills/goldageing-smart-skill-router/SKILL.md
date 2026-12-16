@@ -56,7 +56,7 @@ Condicionadas à disponibilidade real na sessão.
 | Websites | Programação, design, Playwright e testes |
 | Conteúdo | Human Writing, Clean Image e geração de imagens |
 | Arquitetura | Architecture Skill, Blender e revisão técnica humana |
-| Vídeo | Stickman Video Director, Higgsfield |
+| Vídeo | Stickman Video Director, Higgsfield; avatares digitais: GoldAgeing Digital Avatar |
 | Gestão | LOLA, CRM, Drive, Calendar |
 | Contratos | Fontes legais oficiais e revisão profissional quando necessária |
 | Automatização | n8n, APIs e agentes autorizados |

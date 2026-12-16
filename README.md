@@ -155,6 +155,7 @@ Skills em português para a consultoria GoldAgeing: envelhecimento ativo, territ
 | [Modelo de Negócio Silver Economy](skills/07-goldageing-silver-economy/modelo-negocio-silver-economy.md) | Uma empresa quer crescer no mercado 50+ | Segmentos, proposta de valor, validação |
 | [Candidatura a Fundos Europeus](skills/07-goldageing-silver-economy/candidatura-fundos-europeus.md) | Um projeto precisa de financiamento | Lógica de intervenção, memória descritiva, indicadores |
 | [Programa de Combate à Solidão](skills/07-goldageing-silver-economy/programa-combate-solidao.md) | É preciso reduzir o isolamento de pessoas mais velhas | Modelo de sinalização, respostas, avaliação |
+| [Digital Avatar](.claude/skills/goldageing-digital-avatar/SKILL.md) | É preciso um vídeo com avatar digital autorizado (LongCat-Video-Avatar 1.6) | Vídeo privado validado, ou guião e plano de produção; custo 0 EUR, sem publicação. Em formato `SKILL.md` |
 
 ## How To Install
 
@@ -214,6 +215,7 @@ Plano de ação para um município?               -> 07-goldageing-silver-econom
 Negócio para o mercado 50+?                    -> 07-goldageing-silver-economy/modelo-negocio-silver-economy
 Candidatura a financiamento?                   -> 07-goldageing-silver-economy/candidatura-fundos-europeus
 Combater a solidão e o isolamento?             -> 07-goldageing-silver-economy/programa-combate-solidao
+Vídeo com avatar digital autorizado?           -> .claude/skills/goldageing-digital-avatar
 ```
 
 ## Example Prompts
