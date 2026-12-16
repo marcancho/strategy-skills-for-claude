@@ -1,0 +1,14 @@
+# Acrescentar a ~/.codex/config.toml. As chaves vêm de variáveis de ambiente do sistema.
+[mcp_servers.playwright]
+command = "npx"
+args = ["-y", "@playwright/mcp@0.0.87", "--headless", "--isolated"]
+
+[mcp_servers.firecrawl]
+command = "npx"
+args = ["-y", "firecrawl-mcp@3.43.1"]
+env_vars = ["FIRECRAWL_API_KEY"]
+
+[mcp_servers.perplexity]
+command = "npx"
+args = ["-y", "@perplexity-ai/mcp-server@1.5.0"]
+env_vars = ["PERPLEXITY_API_KEY"]
