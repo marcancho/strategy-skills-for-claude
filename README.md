@@ -148,6 +148,7 @@ Skills em português para a consultoria GoldAgeing: envelhecimento ativo, territ
 
 | Skill | Usar quando | Resultado |
 |---|---|---|
+| [Smart Skill Router](.claude/skills/goldageing-smart-skill-router/SKILL.md) | Um pedido pode envolver várias skills ou ferramentas, ou exige coordenação e validação | Combinação mínima de ferramentas, execução validada, limitações explícitas. Já em formato `SKILL.md` e carregada automaticamente pelo Claude Code neste repositório |
 | [Diagnóstico Territorial do Envelhecimento](skills/07-goldageing-silver-economy/diagnostico-territorial-envelhecimento.md) | É preciso um retrato do envelhecimento num município ou região | Indicadores, 8 domínios da OMS, atores, oportunidades |
 | [Certificação Senior-Friendly](skills/07-goldageing-silver-economy/certificacao-senior-friendly.md) | Um negócio ou espaço quer preparar-se para o selo | Grelha de avaliação e plano de melhoria |
 | [Plano Municipal de Envelhecimento Ativo](skills/07-goldageing-silver-economy/plano-municipal-envelhecimento-ativo.md) | Um município precisa de passar do diagnóstico à ação | Eixos, medidas, cronograma, governação, KPIs |
@@ -206,6 +207,7 @@ Need to win approval before the meeting?       -> 06-alignment-and-executive-com
 Need the story?                                -> 06-alignment-and-executive-communication/narrative-builder
 Need a written executive decision?             -> 06-alignment-and-executive-communication/decision-memo
 
+Não sabe que skill/ferramenta usar?            -> .claude/skills/goldageing-smart-skill-router
 Retrato do envelhecimento num território?      -> 07-goldageing-silver-economy/diagnostico-territorial-envelhecimento
 Preparar um selo Senior-Friendly?              -> 07-goldageing-silver-economy/certificacao-senior-friendly
 Plano de ação para um município?               -> 07-goldageing-silver-economy/plano-municipal-envelhecimento-ativo
